@@ -1,0 +1,149 @@
+/* Styles for the whole webpage */
+
+body {
+    background-color: #f6f8bf;
+    font-family: "Sue Ellen Francisco", sans-serif;
+    font-style: normal;
+    text-align: center;
+    margin: 20px;
+   
+    border: 5px solid #d6bf0ded;
+    margin: 20px;
+    padding: 20px;
+}
+.left-section {
+    text-align: left;
+}
+
+/* Main heading */
+
+h1 {
+    color: #7b0333;
+    font-size: 50px;
+    font-family: "Black Han Sans", sans-serif;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+}
+
+.box {
+    text-align: center;
+}
+
+.boxed-text {
+    border: 3px solid #372871;
+    padding: 15px;
+   border-radius: 10px;
+    background-color: #c1d8e4
+}
+
+/* Subheadings */
+
+h2 {
+    color: #c22454;
+    margin-top: 40px;
+    font-family: "Roboto Slab", sans-serif;
+    font-size: 32px;
+}
+
+/* Paragraph styling */
+
+p {
+    font-size: 27px;
+    line-height: 1.6;
+}
+
+/* Image styling */
+
+img {
+    display: block;
+    margin: auto;
+    border-radius: 10px;
+    
+}
+.image-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+figcaption {
+    font-size: 20px;
+}
+
+/* List styling */
+
+ul {
+    list-style-position: inside;
+    font-size: 30px;
+}
+summary {
+    font-family: "Roboto Slab", sans-serif;
+    font-size: 32px;
+    color: #c22454;
+    font-weight: bold;
+}
+.small-text {
+    font-size: 15px;
+}
+
+summary:hover {
+    color: #7b0333;
+}
+
+/* Table styling */
+
+table {
+    margin: auto;
+    border-collapse: collapse;
+    width: 60%;
+}
+
+/* Table cells */
+
+th, td {
+    border: 3px solid #372871;
+    padding: 10px;
+    font-size: 30px;
+}
+ 
+td{
+    background-color: #c1d8e4;
+}
+
+/* Table heading */
+
+th {
+    background-color: #9fcadf;
+}
+
+hr {
+    border: none;
+    height: 2px;
+    background-color: #d6bf0ded;
+}
+
+/* Link styling */
+
+a {
+    color: #372871;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+
+
+/* Link hover effect */
+
+a:hover {
+    color: #8c02b6;
+}
